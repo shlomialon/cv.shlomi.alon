@@ -1,4 +1,5 @@
 # Shlomi Alon — CV site
 
 Live: https://shlomialon.github.io/cv.shlomi.alon/
-Updated December 2026 with verified 2026 project work. Employment history source: CV sent 19 May 2024; current role after 2024 to be confirmed by Shlomi.
+
+Simple, clear CV updated December 2026. Shlomi manages 8 people across two teams at KLA: 5 software developers and 3 automation developers using TypeScript and Playwright. Includes applied AI / AI agents experience.
